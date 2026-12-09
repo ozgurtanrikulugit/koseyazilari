@@ -1,10 +1,10 @@
 Hürriyet: CALISTI, 50 yazi
-Sabah: CALISTI, 13 yazi
+Sabah: CALISTI, 15 yazi
 Habertürk: CALISTI, 13 yazi
 Milliyet: CALISMADI
 Sözcü: CALISMADI
 Cumhuriyet: CALISTI, 100 yazi
 Karar: CALISMADI
 Yeni Şafak: CALISMADI
-BirGün: CALISMADI
+BirGün: CALISTI, 72 yazi
 Dünya: CALISTI, 25 yazi
