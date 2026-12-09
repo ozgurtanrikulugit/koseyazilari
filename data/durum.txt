@@ -6,5 +6,5 @@ Sözcü: CALISMADI
 Cumhuriyet: CALISTI, 100 yazi
 Karar: CALISMADI
 Yeni Şafak: CALISMADI
-BirGün: CALISTI, 72 yazi
+BirGün: CALISMADI
 Dünya: CALISTI, 25 yazi
