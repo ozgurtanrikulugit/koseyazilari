@@ -1,4 +1,4 @@
-Hürriyet: CALISTI, 49 yazi
+Hürriyet: CALISTI, 50 yazi
 Sabah: CALISTI, 9 yazi
 Habertürk: CALISTI, 13 yazi
 Milliyet: CALISMADI
