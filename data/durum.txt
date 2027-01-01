@@ -1,5 +1,5 @@
 Hürriyet: CALISTI, 50 yazi
-Sabah: CALISTI, 12 yazi
+Sabah: CALISTI, 13 yazi
 Habertürk: CALISTI, 13 yazi
 Milliyet: CALISMADI
 Sözcü: CALISMADI
